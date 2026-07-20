@@ -1,6 +1,7 @@
-# 📦 JSON Formatter & Validator
+
 
 <div align="center">
+# 📦 JSON Formatter & Validator
 
 ### A Professional Python CLI Utility for JSON Validation, Formatting & Analysis
 
