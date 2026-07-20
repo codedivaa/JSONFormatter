@@ -2,8 +2,6 @@
 
 <div align="center">
 
-# 📦 JSON Formatter & Validator
-
 ### A Professional Python CLI Utility for JSON Validation, Formatting & Analysis
 
 A modern command-line application built with Python that helps developers validate JSON, format messy JSON into readable structures, minify JSON for production, inspect JSON files, and analyze JSON statistics—all from an interactive terminal interface.
